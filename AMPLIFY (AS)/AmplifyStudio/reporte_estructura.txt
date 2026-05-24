@@ -1,0 +1,20 @@
+REPORTE DE ESTRUCTURA DEL PROYECTO
+========================================
+Archivo encontrado: .\analizar_proyecto.py
+Archivo encontrado: .\automatizar.py
+Archivo encontrado: .\fix_amplify.py
+Archivo encontrado: .\index.html
+Archivo encontrado: .\limpiar_y_activar.py
+Archivo encontrado: .\components\footer.html
+Archivo encontrado: .\components\navbar.html
+Archivo encontrado: .\css\animations.css
+Archivo encontrado: .\css\components.css
+Archivo encontrado: .\css\layout.css
+Archivo encontrado: .\css\main.css
+Archivo encontrado: .\css\portafolio.css
+Archivo encontrado: .\css\responsive.css
+Archivo encontrado: .\js\app.js
+Archivo encontrado: .\pages\acerca.html
+Archivo encontrado: .\pages\concepto.html
+Archivo encontrado: .\pages\contacto.html
+Archivo encontrado: .\pages\portafolio.html
